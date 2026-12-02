@@ -14,8 +14,8 @@ Expediente detectivesco interactivo basado en el Sitio A (Google Sites) implemen
 Menú de pestañas con rutas por hash:
 * `#/inicio`
 * `#/agenda`
-* `#/oradores`
-* `#/lugar`
+* `#/evidencias`
+* `#/resolucion`
 
 ## 🛠️ Instalación y ejecución
 

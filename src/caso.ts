@@ -23,13 +23,13 @@ import conclusion from './assets/caso/conclusion.jpg'
 export const LOREM =
   'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
 
-export type PageId = 'inicio' | 'interrogatorios' | 'oradores' | 'lugar'
+export type PageId = 'inicio' | 'interrogatorios' | 'evidencias' | 'resolucion'
 
 export const NAV: { id: PageId; label: string }[] = [
   { id: 'inicio', label: 'Inicio' },
   { id: 'interrogatorios', label: 'Interrogatorios' },
-  { id: 'oradores', label: 'Oradores' },
-  { id: 'lugar', label: 'Lugar' },
+  { id: 'evidencias', label: 'Evidencias' },
+  { id: 'resolucion', label: 'Resolucion' },
 ]
 
 export type Question = {
@@ -168,7 +168,7 @@ export const Q3: Question = {
   answer: 'Es importante conocer todas dimensiones de un caso',
 }
 
-/* ---------------------------------------------------------------- ORADORES */
+/* ---------------------------------------------------------------- EVIDENCIAS */
 export const HIDDEN = {
   title: 'Evidencias ocultas',
   intro: '«Los testimonios revelan que el conflicto podría estar relacionado con prejuicios y prácticas educativas poco flexibles. Es momento de relacionar las evidencias».',
@@ -216,7 +216,7 @@ export const CONCEPTS = {
   ],
 }
 
-/* ------------------------------------------------------------------- LUGAR */
+/* ------------------------------------------------------------------- RESOLUCION */
 export const RESOLUTION = {
   title: 'Resolución del caso',
   intro: '«La investigación ha identificado prejuicios, dificultades de comunicación y ausencia de estrategias inclusivas. Ahora debes proponer una solución».',
@@ -248,7 +248,7 @@ export const PLAN = {
 }
 
 export const CONCLUSION = {
-  title: 'Con clusión del investigador',
+  title: 'Conclusión del investigador',
   photo: conclusion,
   paragraphs: [
     '«El problema no radicaba exclusivamente en las características del estudiante, sino también en un entorno educativo que no reconocía sus necesidades y reproducía prejuicios sobre el TDAH.',

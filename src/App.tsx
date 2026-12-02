@@ -2,10 +2,10 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import gsap from 'gsap'
 import Lenis from 'lenis'
 import { NAV, TOTAL_QUESTIONS, type PageId } from './caso'
-import { Interrogatorios, Inicio, Lugar, Oradores } from './pages'
+import { Interrogatorios, Inicio, Resolucion, Evidencias } from './pages'
 import { CaseContext, Pin } from './ui'
 
-const PAGES: Record<PageId, () => React.JSX.Element> = { inicio: Inicio, interrogatorios: Interrogatorios, oradores: Oradores, lugar: Lugar }
+const PAGES: Record<PageId, () => React.JSX.Element> = { inicio: Inicio, interrogatorios: Interrogatorios, evidencias: Evidencias, resolucion: Resolucion }
 
 const fromHash = (): PageId => {
   const id = window.location.hash.replace(/^#\/?/, '') as PageId
@@ -33,7 +33,7 @@ export default function App() {
 
   const reveal = useCallback((id: string) => setRevealed((r) => (r.has(id) ? r : new Set(r).add(id))), [])
 
-  /* navegación por hash: cada página del Sitio A es una ruta (#/interrogatorios, #/oradores…) */
+  /* navegación por hash: cada página del Sitio A es una ruta (#/interrogatorios, #/evidencias…) */
   useEffect(() => {
     const onHash = () => setPage(fromHash())
     window.addEventListener('hashchange', onHash)

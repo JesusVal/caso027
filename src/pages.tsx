@@ -175,8 +175,8 @@ export function Interrogatorios() {
   )
 }
 
-/* ================================================================ ORADORES */
-export function Oradores() {
+/* ================================================================ EVIDENCIAS */
+export function Evidencias() {
   return (
     <>
       <Sec label="Evidencias ocultas" className="sec--cover" labelledBy="h-hidden">
@@ -243,8 +243,8 @@ export function Oradores() {
   )
 }
 
-/* ================================================================ LUGAR */
-export function Lugar() {
+/* ================================================================ RESOLUCION */
+export function Resolucion() {
   return (
     <>
       <Sec label="Resolución" className="sec--cover" labelledBy="h-res">
