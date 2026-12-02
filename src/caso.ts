@@ -8,12 +8,6 @@ import ev2 from './assets/caso/ev-2.png'
 import ev3 from './assets/caso/ev-3.jpg'
 import evidencias from './assets/caso/evidencias.jpg'
 import pistas from './assets/caso/pistas.jpg'
-import conceptos from './assets/caso/conceptos.jpg'
-import neurodiversidad from './assets/caso/neurodiversidad.jpg'
-import tdah from './assets/caso/tdah.jpg'
-import barreras from './assets/caso/barreras.jpg'
-import discriminacion from './assets/caso/discriminacion.jpg'
-import inclusion from './assets/caso/inclusion.jpg'
 import conclusion from './assets/caso/conclusion.jpg'
 
 /* Contenido del Sitio A (sites.google.com/alumnos.udg.mx/caso-027), en el orden
@@ -53,6 +47,8 @@ export const HEADER = {
   institution: 'Centro Universitario de Ciencias Económico Administrativas',
   institutionShort: 'CUCEA',
   institutionUrl: 'https://www.cucea.udg.mx/',
+  reportLabel: 'INFORME FINAL',
+  reportUrl: 'https://docs.google.com/document/d/1U4t1dWIkIgAvNXFUZRIhg3y0Vti9n-vgFpN-Zl57d9w',
 }
 
 export const INVESTIGATORS = [
@@ -204,16 +200,9 @@ export const Q4: Question = {
 }
 
 export const CONCEPTS = {
-  title: 'Conceptos que debes identificar',
-  photo: conceptos,
-  list: ['Neurodiversidad.', 'TDAH.', 'Barreras para el aprendizaje y la participación.', 'Discriminación.', 'Inclusión educativa.'],
-  cards: [
-    { title: 'Neurodiversidad', photo: neurodiversidad, text: 'Es una forma diferente en la que funciona el cerebro, por lo que se pueden percibir diferencias al aprender, comportarse, relacionarse y responder ante diversas situaciones.' },
-    { title: 'TDAH', photo: tdah, text: 'Es un trastorno del neurodesarrollo, pueden tener dificultades para mantener la atención, controlar impulsos, organizarse y regular su comportamiento.' },
-    { title: 'Barreras para el aprendizaje y la participación', photo: barreras, text: 'Son aquellos obstáculos o dificultades que surgen en el entorno educativo y que pueden impedir o limitar que un estudiante participe, aprenda y desarrolle plenamente sus habilidades.' },
-    { title: 'Discriminación', photo: discriminacion, text: 'Es el trato desigual, injusto o excluyente que recibe una persona o grupo debido a sus características, condiciones, capacidades, identidad o forma de ser, lo que puede limitar sus derechos, oportunidades y participación en la sociedad.' },
-    { title: 'Inclusión educativa', photo: inclusion, text: 'Implica reconocer la diversidad del alumnado y generar condiciones que permitan que todas las personas puedan acceder, participar y aprender.' },
-  ],
+  title: 'Expediente completo',
+  linkLabel: 'Abrir el expediente completo',
+  url: 'https://docs.google.com/document/d/12z9sOFXx7SFlsPSEMGdWxJVMzRTLjPPiJoh11taSGN4',
 }
 
 /* ------------------------------------------------------------------- RESOLUCION */

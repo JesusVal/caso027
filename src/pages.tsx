@@ -32,10 +32,16 @@ export function Inicio() {
           <h1 className="cover__title">{HEADER.title}</h1>
           <p className="cover__inst">
             {HEADER.institution}
-            <a className="label-link" href={HEADER.institutionUrl} target="_blank" rel="noreferrer">
-              {HEADER.institutionShort} <span aria-hidden="true">↗</span>
-              <span className="sr-only"> (se abre en una pestaña nueva)</span>
-            </a>
+            <span className="cover__links">
+              <a className="label-link" href={HEADER.institutionUrl} target="_blank" rel="noreferrer">
+                {HEADER.institutionShort} <span aria-hidden="true">↗</span>
+                <span className="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
+              <a className="label-link label-link--alt" href={HEADER.reportUrl} target="_blank" rel="noreferrer">
+                {HEADER.reportLabel} <span aria-hidden="true">↗</span>
+                <span className="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
+            </span>
           </p>
           <Detective className="cover__doodle" />
           <p className="cover__no" aria-hidden="true">{HEADER.caseNo}</p>
@@ -211,31 +217,15 @@ export function Evidencias() {
 
       <Thread flip />
 
-      <Sec label="Conceptos clave" className="sec--concepts" labelledBy="h-concepts">
-        <div className="concepts-head">
-          <figure className="polaroid polaroid--sm reveal" style={{ '--r': '-2deg' } as CSSProperties}>
-            <Clip />
-            <div className="polaroid__img"><img src={CONCEPTS.photo} alt="" loading="lazy" draggable={false} /></div>
-          </figure>
+      <Sec label="Expediente completo" className="sec--concepts" labelledBy="h-concepts">
+        <div className="concepts-head concepts-head--solo">
           <Note tone="yellow" rot={1.4} className="concepts-list reveal">
             <h2 id="h-concepts" className="note__title">{CONCEPTS.title}</h2>
-            <ul>
-              {CONCEPTS.list.map((c) => (
-                <li key={c}>{c}</li>
-              ))}
-            </ul>
+            <p className="note__link">
+              <a href={CONCEPTS.url} target="_blank" rel="noopener noreferrer">{CONCEPTS.linkLabel}</a>
+            </p>
           </Note>
         </div>
-        <ul className="concept-cards">
-          {CONCEPTS.cards.map((c, i) => (
-            <li key={c.title} className="indexcard concept reveal" style={{ '--r': `${ROTS[i % 5]}deg` } as CSSProperties}>
-              <Pin />
-              <img src={c.photo} alt="" loading="lazy" draggable={false} />
-              <h3 className="indexcard__title">{c.title}</h3>
-              <p className="indexcard__text">{c.text}</p>
-            </li>
-          ))}
-        </ul>
       </Sec>
 
       <Ending />
