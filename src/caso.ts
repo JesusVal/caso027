@@ -23,11 +23,11 @@ import conclusion from './assets/caso/conclusion.jpg'
 export const LOREM =
   'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
 
-export type PageId = 'inicio' | 'agenda' | 'oradores' | 'lugar'
+export type PageId = 'inicio' | 'interrogatorios' | 'oradores' | 'lugar'
 
 export const NAV: { id: PageId; label: string }[] = [
   { id: 'inicio', label: 'Inicio' },
-  { id: 'agenda', label: 'Agenda' },
+  { id: 'interrogatorios', label: 'Interrogatorios' },
   { id: 'oradores', label: 'Oradores' },
   { id: 'lugar', label: 'Lugar' },
 ]
@@ -141,7 +141,7 @@ export const Q2: Question = {
 
 export const ENDING = 'Continuara'
 
-/* ------------------------------------------------------------------ AGENDA */
+/* ------------------------------------------------------------------ interrogatorios */
 export const INTERROGATORIOS = {
   title: 'Interrogatorios',
   intro: '«Para reconstruir los hechos, será necesario escuchar a quienes estuvieron involucrados».',

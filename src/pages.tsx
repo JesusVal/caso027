@@ -139,8 +139,8 @@ export function Inicio() {
   )
 }
 
-/* ================================================================ AGENDA */
-export function Agenda() {
+/* ================================================================ interrogatorios */
+export function Interrogatorios() {
   return (
     <>
       <Sec label="Interrogatorios" className="sec--cover" labelledBy="h-interro">
